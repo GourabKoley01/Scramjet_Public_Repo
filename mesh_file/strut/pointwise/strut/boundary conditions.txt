@@ -1,0 +1,79 @@
+steady
+density based
+energy: on 
+viscous : 
+	k-omega
+	SST		
+	1.compressibiity effects 
+	2. Production Limiter
+Species Transport: 
+	mixture material : hydrogen-air
+	
+material 
+	air: 
+		density: ideal gas
+		viscosity: 
+
+	hydrogen-air
+		density: ideal gas
+		cp : mixing law
+		thermal conductivity: ideal gas mixing law
+		viscosity : ideal-gas-mixing-law
+		mass diffusivity: kinetic-theory 
+
+boundary condition
+	fuel_inlet : pressure far-field
+	  gauge pressure: 0
+	  mach number : 1
+	  turbulence intensity: 5% 
+	  turbulent viscosity ratio : 10 
+	  temperature : 300 
+	  species: 
+		H2:1 
+		o2:0
+		h2o:0
+
+	inlet_air : pressure far-field
+	  gauage pressure : 0
+	  mach number: 1.7
+	  turbulence intensity: 5% 
+	  turbulent viscosity ratio : 10 
+	  temperature : 700 
+	  species: 
+		H2:0 
+		o2:0
+		h2o:0
+	
+	outlet: pressure-outlet
+	  gauage pressure:0
+	  pressure profile multiplier :1
+	  backward direction : normal to boundary 
+	  turbulence intensity: 5% 
+	  turbulent viscosity ratio : 10 
+	  temperature : 700 
+	  species: 
+		H2:0 
+		o2:0
+		h2o:0
+	  acoustic wave modelling: off
+	
+	bottom_Wall : wall
+	side_Walls  : wall
+	strut_Wall  : wall
+	top_Wall    : wall
+
+Methods : 
+	Formulation: Implicit
+	Flux Type : AUSM 
+	spatial discritization : 
+		Gradient : least Square Cell Based
+		Flow     : Second Order Upwind 
+		Tke      : Second Order upwind 
+		SDR      : Second Order Upwind 
+	Higher Order relaxation 
+		Flow Variables only : 0.25
+	Convergence Acceleration for Stretched meshes 
+
+Control 
+	courant Number: 5	
+	
