@@ -1,0 +1,35 @@
+' ******************************************************************************
+' swxJRNL.swj - journal recorded on 03/23/24 by Gourab
+' *****************************************************************************
+Dim swApp As Object
+
+Dim Part As Object
+Dim boolstatus As Boolean
+Dim longstatus As Long, longwarnings As Long
+
+Sub main()
+
+Set swApp = Application.SldWorks
+
+swApp.ActivateDoc2 "Part1", False, longstatus
+Set Part = swApp.ActiveDoc
+Set Part = swApp.ActiveDoc
+Dim myModelView As Object
+Set myModelView = Part.ActiveView
+myModelView.FrameLeft = 0
+myModelView.FrameTop = 0
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+
+' Redraw
+Part.GraphicsRedraw2
+boolstatus = Part.Extension.SelectByRay(1.244700769120754558e-05, 0.05008158877150492572, 0.002278868500923181273, 0.8544534328530630773, -0.13035357857320784, -0.5029088144373440317, 0.0001344952210028514282, 1, True, 0, 0)
+boolstatus = Part.Extension.SelectByRay(-1.842992941192278522e-05, 0.04486066690225243292, 0.003368687132933700923, 0.8544534328530630773, -0.13035357857320784, -0.5029088144373440317, 0.0004016005779909782706, 1, True, 0, 0)
+boolstatus = Part.Extension.SelectByRay(0.002822352904388480965, 0.04970081871013576347, 0.003477547560407856508, 0.8544534328530630773, -0.13035357857320784, -0.5029088144373440317, 0.0004016005779909782706, 1, True, 0, 0)
+boolstatus = Part.Extension.SelectByRay(0.05087006100518465246, 0.0002704062345628699404, 0.003329910911645583838, 0.8544534328530630773, -0.13035357857320784, -0.5029088144373440317, 0.0009993107502265111217, 1, True, 0, 0)
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+swApp.ExitApp
+End Sub
