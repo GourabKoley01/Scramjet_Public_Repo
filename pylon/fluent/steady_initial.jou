@@ -1,0 +1,39 @@
+file
+
+read-case
+pylon_k_w_sst_reacting.cas.h5
+#k_omega_sst_c2_t2_reacting_species_transport_ti_uRANS.dat.h5
+
+
+
+/solve/initialize/initialize-flow
+
+/file/autosave/data-frequency 25
+/file/autosave/max-file 100
+
+/file/auto-save/root-name "/scratch/18ae91r10/Gourab/pylon_case_1_uRANS-reacting/results/"
+/solve/dual-time-iterate 10000 50
+
+quit
+
+/file
+
+write-case-data
+
+y
+
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+
+exit

@@ -1,0 +1,430 @@
+
+              Welcome to ANSYS Fluent 2021 R2
+
+              Copyright 1987-2021 ANSYS, Inc. All Rights Reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: May 28 2021 13:54:23 EDT  Build Id: 10201  
+ 
+Host spawning Node 0 on machine "Gourab" (win64).
+
+-----------------------------------------------------------------------------------
+ID    Hostname  Core  O.S.         PID    Vendor                                  
+-----------------------------------------------------------------------------------
+n4    Gourab    5/12  Windows-x64  8444   AMD Ryzen 5 4600H with Radeon Graphics  
+n3    Gourab    4/12  Windows-x64  12868  AMD Ryzen 5 4600H with Radeon Graphics  
+n2    Gourab    3/12  Windows-x64  3848   AMD Ryzen 5 4600H with Radeon Graphics  
+n1    Gourab    2/12  Windows-x64  12120  AMD Ryzen 5 4600H with Radeon Graphics  
+n0*   Gourab    1/12  Windows-x64  17376  AMD Ryzen 5 4600H with Radeon Graphics  
+host  Gourab          Windows-x64  9192   AMD Ryzen 5 4600H with Radeon Graphics  
+
+MPI Option Selected: intel
+Selected system interconnect: default
+-----------------------------------------------------------------------------------
+
+Cleanup script file is G:\\internship\\pylon\\2D\\case_2\\cleanup-fluent-Gourab-9192.bat
+
+Posting ANSYS Product Improvement Program startup data
+Done.
+
+Reading journal file G:\internship\pylon\2D\case_2\_read_fluent_case_.jou...
+
+> ;Journal file automatically created by Fluent!
+
+
+define/                 parallel/               server/
+display/                plot/                   solve/
+exit                    preferences/            surface/
+file/                   print-license-usage     views/
+mesh/                   report/
+
+> (read-case-base "G:/internship/pylon/2D/case_2/test_c2_p.cas")
+
+
+> /file read-case "G:/internship/pylon/2D/case_2/test_c2_p.cas"
+Reading "G:/internship/pylon/2D/case_2/test_c2_p.cas"...
+
+Buffering for file scan...
+
+   46061 nodes.
+   45424 quadrilateral cells, zone  2.
+   90212 2D interior faces, zone  3.
+       9 2D wall faces, zone  4.
+      76 2D pressure-far-field faces, zone  5.
+       6 2D pressure-far-field faces, zone  6.
+     370 2D wall faces, zone  7.
+      29 2D wall faces, zone  8.
+      59 2D wall faces, zone  9.
+      29 2D wall faces, zone 10.
+     105 2D pressure-outlet faces, zone 11.
+      77 2D wall faces, zone 12.
+     512 2D wall faces, zone 13.
+
+Building...
+     mesh
+	auto partitioning mesh by Metis (fast),
+	distributing mesh
+		parts.....,
+		faces.....,
+		nodes.....,
+		cells.....,
+        bandwidth reduction using Reverse Cuthill-McKee: 8021/106 = 75.6698
+     materials,
+     interface,
+     domains,
+     zones,
+	top_walls
+	pylon_walls
+	outlet
+	cavity_vertical_walls
+	cavity_horizontal_walls
+	cavity_angular_walls
+	bottom_walls
+	inlet_fuel
+	inlet_air
+	ignitor
+	interior-vc-2
+	vc-2
+     parallel,
+Done.
+
+Preparing mesh for display...
+Warning: Pressure far-field boundary condition can only be used with ideal gas law.
+  Please change either the boundary condition type or enable ideal gas law.
+  Solver cannot proceed until this is fixed.
+	Warning: Pressure far-field boundary condition can only be used with ideal gas law.
+  Please change either the boundary condition type or enable ideal gas law.
+  Solver cannot proceed until this is fixed.
+	Done.
+
+
+> 
+> (cx-gui-do cx-set-toggle-button2 "General*Table1*Table2(Solver)*ButtonBox1(Type)*Density-Based" #t)
+(cx-gui-do cx-activate-item "General*Table1*Table2(Solver)*ButtonBox1(Type)*Density-Based")
+Warning: Pressure far-field boundary condition can only be used with ideal gas law.
+  Please change either the boundary condition type or enable ideal gas law.
+  Solver cannot proceed until this is fixed.
+	(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame2(Domain)*Table1*Table3(Mesh)*PushButton4(Check)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuCheck*Perform Mesh Check")
+
+ Domain Extents:
+   x-coordinate: min (m) = 0.000000e+00, max (m) = 4.476750e+02
+   y-coordinate: min (m) = -6.711823e+00, max (m) = 1.270000e+01
+ Volume statistics:
+   minimum volume (m3): 8.383364e-04
+   maximum volume (m3): 1.052536e+00
+     total volume (m3): 6.462178e+03
+ Face area statistics:
+   minimum face area (m2): 3.870349e-03
+   maximum face area (m2): 2.050176e+00
+ Checking mesh.....................................
+Done.
+ (cx-gui-do cx-activate-item "Ribbon*Frame1*Frame2(Domain)*Table1*Table3(Mesh)*PushButton5(  Quality)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuQuality*Evaluate Mesh Quality")
+
+Mesh Quality:
+
+Minimum Orthogonal Quality =  8.89422e-02 cell 6568 on zone 2 (ID: 381 on partition: 1) at location ( 1.79005e+02,  9.75695e-02)
+
+Maximum Aspect Ratio =  5.12765e+02 cell 279 on zone 2 (ID: 29877 on partition: 4) at location ( 3.63915e+02, -3.78487e+00)
+(cx-gui-do cx-set-toggle-button2 "General*Table1*Table2(Solver)*ToggleBox5(Time)*Transient" #t)
+(cx-gui-do cx-activate-item "General*Table1*Table2(Solver)*ToggleBox5(Time)*Transient")
+
+Warning: explicit time-stepping not available. Using 1st-order dual-time.Warning: Pressure far-field boundary condition can only be used with ideal gas law.
+  Please change either the boundary condition type or enable ideal gas law.
+  Solver cannot proceed until this is fixed.
+	(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Energy (Off)"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Energy (Off)"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Energy (Off)"))
+(cx-gui-do cx-activate-item "Energy*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Viscous (SST k-omega)"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Viscous (SST k-omega)"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Viscous (SST k-omega)"))
+(cx-gui-do cx-activate-item "Viscous Model*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Species (Off)"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Species (Off)"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Species (Off)"))
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 1)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 2)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 1)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 2)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 3)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 4)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 5)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 6)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-set-toggle-button2 "Species Model*Table1*ToggleBox1(Model)*Species Transport" #t)
+(cx-gui-do cx-activate-item "Species Model*Table1*ToggleBox1(Model)*Species Transport")
+(cx-gui-do cx-set-list-selections "Species Model*Table2*Table1(Mixture Properties)*DropDownList2(Mixture Material)" '( 18))
+(cx-gui-do cx-activate-item "Species Model*Table2*Table1(Mixture Properties)*DropDownList2(Mixture Material)")
+(cx-gui-do cx-set-toggle-button2 "Species Model*Table1*Frame3(Reactions)*ToggleBox1*CheckButton1(Volumetric)" #t)
+(cx-gui-do cx-activate-item "Species Model*Table1*Frame3(Reactions)*ToggleBox1*CheckButton1(Volumetric)")
+(cx-gui-do cx-set-toggle-button2 "Species Model*Table2*Frame5(Turbulence-Chemistry Interaction)*ToggleBox1*Eddy-Dissipation Concept" #t)
+(cx-gui-do cx-activate-item "Species Model*Table2*Frame5(Turbulence-Chemistry Interaction)*ToggleBox1*Eddy-Dissipation Concept")
+(cx-gui-do cx-set-toggle-button2 "Species Model*Table2*Frame5(Turbulence-Chemistry Interaction)*ToggleBox1*Eddy-Dissipation" #t)
+(cx-gui-do cx-activate-item "Species Model*Table2*Frame5(Turbulence-Chemistry Interaction)*ToggleBox1*Eddy-Dissipation")
+(cx-gui-do cx-activate-item "Species Model*PanelButtons*PushButton1(OK)")
+
+Warning: Enabling energy equation as required by species reaction model.
+
+Material hydrogen-air:
+  Changing method of "Reaction" to "eddy-dissipation".
+Warning: Pressure far-field boundary condition can only be used with ideal gas law.
+  Please change either the boundary condition type or enable ideal gas law.
+  Solver cannot proceed until this is fixed.
+	(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Species (Species Transport, Reactions)"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Materials|Mixture|hydrogen-air"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Materials|Mixture|hydrogen-air"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Materials|Mixture|hydrogen-air"))
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList4(Density)" '( 1))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList4(Density)")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList6(Thermal Conductivity)" '( 6))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList6(Thermal Conductivity)")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList7(Viscosity)" '( 8))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList7(Viscosity)")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList9(Mass Diffusivity)" '( 3))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList9(Mass Diffusivity)")
+(cx-gui-do cx-activate-item "Create/Edit Materials*PanelButtons*PushButton3(Change/Create)")
+(cx-gui-do cx-activate-item "Create/Edit Materials*PanelButtons*PushButton1(Close)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Viscous (SST k-omega)"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Viscous (SST k-omega)"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Viscous (SST k-omega)"))
+(cx-gui-do cx-set-toggle-button2 "Viscous Model*Table1*ToggleBox21(Options)*CheckButton6(Compressibility Effects)" #t)
+(cx-gui-do cx-activate-item "Viscous Model*Table1*ToggleBox21(Options)*CheckButton6(Compressibility Effects)")
+(cx-gui-do cx-activate-item "Viscous Model*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*Table2*PushButton2(Operating Conditions)")
+(cx-gui-do cx-set-expression-entry "Operating Conditions*Frame1*Table1(Pressure)*ExpressionEntry2(Operating Pressure)" '("0" . 0))
+(cx-gui-do cx-activate-item "Operating Conditions*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '())
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 5))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 1)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 2)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 3)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 4)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 5)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 6)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 7)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-set-list-selections "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*DropDownList1(Specification Method)" '( 3))
+(cx-gui-do cx-enable-apply-button "Pressure Far-Field")
+(cx-gui-do cx-activate-item "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*DropDownList1(Specification Method)")
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*ExpressionEntry9(Turbulent Intensity)" '("0.01" . 0))
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame2(Domain)*Table1*Table3(Mesh)*PushButton6(Scale)")
+(cx-gui-do cx-set-list-selections "Scale Mesh*Table1*Table2(Scaling)*DropDownList2(Mesh Was Created In)" '( 3))
+(cx-gui-do cx-activate-item "Scale Mesh*Table1*Table2(Scaling)*DropDownList2(Mesh Was Created In)")
+(cx-gui-do cx-set-list-selections "Scale Mesh*Table1*DropDownList3(View Length Unit In)" '( 2))
+(cx-gui-do cx-activate-item "Scale Mesh*Table1*DropDownList3(View Length Unit In)")
+(cx-gui-do cx-activate-item "Scale Mesh*Table1*Table2(Scaling)*PushButton4(Scale)")
+(cx-gui-do cx-activate-item "Scale Mesh*PanelButtons*PushButton1(Close)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-set-list-selections "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*DropDownList1(Specification Method)" '( 3))
+(cx-gui-do cx-enable-apply-button "Pressure Far-Field")
+(cx-gui-do cx-activate-item "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*DropDownList1(Specification Method)")
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*ExpressionEntry11(Hydraulic Diameter)" '("0.0127" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table12*ExpressionEntry1(Mach Number)" '("1.7" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table11*ExpressionEntry1(Gauge Pressure)" '("88000" . 0))
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 1)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 3)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 1)
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame2(Thermal)*Table1*Table1*ExpressionEntry1(Temperature)" '("700" . 0))
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 3)
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame4(Species)*Table1*Table6(Species Mass Fractions)*Table2*ExpressionEntry1(o2)" '("0.232" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame4(Species)*Table1*Table6(Species Mass Fractions)*Table3*ExpressionEntry1(h2o)" '("0.032" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame4(Species)*Table1*Table6(Species Mass Fractions)*Table2*ExpressionEntry1(o2)" '("0.232" . 0))
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-enable-apply-button "Pressure Far-Field")
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*ExpressionEntry9(Turbulent Intensity)" '("0.01" . 0))
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 6))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 1)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 2)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 3)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 4)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 5)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 6)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 7)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-set-list-selections "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*DropDownList1(Specification Method)" '( 3))
+(cx-gui-do cx-enable-apply-button "Pressure Far-Field")
+(cx-gui-do cx-activate-item "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*DropDownList1(Specification Method)")
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*ExpressionEntry9(Turbulent Intensity)" '("0.01" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table3(Turbulence)*ExpressionEntry11(Hydraulic Diameter)" '("0.002" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table14*ExpressionEntry1(X-Component of Flow Direction)" '("0" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table15*ExpressionEntry1(Y-Component of Flow Direction)" '("1" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table12*ExpressionEntry1(Mach Number)" '("1" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame1(Momentum)*Table1*Table11*ExpressionEntry1(Gauge Pressure)" '("101325" . 0))
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 1)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 3)
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame4(Species)*Table1*Table6(Species Mass Fractions)*Table1*ExpressionEntry1(h2)" '("1" . 0))
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 8))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 1)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 2)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 3)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 4)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 5)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 6)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 7)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 8)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-item "Pressure Outlet*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-enable-apply-button "Pressure Outlet")
+(cx-gui-do cx-set-expression-entry "Pressure Outlet*Frame2*Frame2*Frame1(Momentum)*Table1*Table3(Turbulence)*ExpressionEntry9(Backflow Turbulent Intensity)" '("0.01" . 0))
+(cx-gui-do cx-activate-item "Pressure Outlet*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Pressure Outlet*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 0))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 3))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 1)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 2)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 3)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 4)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 5)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 6)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 7)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 8)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 9)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 10)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 1)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 2)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 3)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 4)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 5)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-enable-apply-button "Wall")
+(cx-gui-do cx-enable-apply-button "Wall")
+(cx-gui-do cx-set-toggle-button2 "Wall*Frame4*Frame1(Momentum)*Table1*Frame2*Frame1*Table1*ToggleBox1(Shear Condition)*Specified Shear" #t)
+(cx-gui-do cx-activate-item "Wall*Frame4*Frame1(Momentum)*Table1*Frame2*Frame1*Table1*ToggleBox1(Shear Condition)*Specified Shear")
+(cx-gui-do cx-activate-item "Wall*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-enable-apply-button "Wall")
+(cx-gui-do cx-activate-item "Wall*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Methods"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Methods"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Methods"))
+(cx-gui-do cx-set-list-selections "Solution Methods*Table1*Table1*DropDownList1(Formulation)" '( 0))
+(cx-gui-do cx-activate-item "Solution Methods*Table1*Table1*DropDownList1(Formulation)")
+(cx-gui-do cx-set-list-selections "Solution Methods*Table1*Table1*DropDownList2(Flux Type)" '( 1))
+(cx-gui-do cx-activate-item "Solution Methods*Table1*Table1*DropDownList2(Flux Type)")
+(cx-gui-do cx-set-toggle-button2 "Solution Methods*Table1*CheckButton7(Warped-Face Gradient Correction)" #t)
+(cx-gui-do cx-activate-item "Solution Methods*Table1*CheckButton7(Warped-Face Gradient Correction)")
+(cx-gui-do cx-set-toggle-button2 "Solution Methods*Table1*Table8*CheckButton1(High Order Term Relaxation)" #t)
+(cx-gui-do cx-activate-item "Solution Methods*Table1*Table8*CheckButton1(High Order Term Relaxation)")
+(cx-gui-do cx-activate-item "Solution Methods*Table1*Table8*PushButton2(Options)")
+(cx-gui-do cx-set-toggle-button2 "Relaxation Options*Table1(Variables)*ToggleBox1*All Variables" #t)
+(cx-gui-do cx-activate-item "Relaxation Options*Table1(Variables)*ToggleBox1*All Variables")
+(cx-gui-do cx-activate-item "Relaxation Options*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Controls"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Controls"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Controls"))
+(cx-gui-do cx-activate-item "Solution Controls*Table1*Table2*PushButton4(Equations)")
+(cx-gui-do cx-activate-item "Equations*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Solution Controls*Table1*Table2*PushButton6(Advanced)")
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 1)
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 2)
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 0)
+(cx-gui-do cx-activate-item "Advanced Solution Controls*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Initialization"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Initialization"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Initialization"))
+(cx-gui-do cx-set-list-selections "Solution Initialization*Table1*DropDownList1(Compute from)" '( 2))
+(cx-gui-do cx-activate-item "Solution Initialization*Table1*DropDownList1(Compute from)")
+(cx-gui-do cx-activate-item "Solution Initialization*Table1*Frame9*PushButton4(Species)")
+(cx-gui-do cx-set-list-selections "Select Boundary Species*Table1*Frame2(Selected)*List1(Species)" '( 0))
+(cx-gui-do cx-activate-item "Select Boundary Species*Table1*Frame2(Selected)*List1(Species)")
+(cx-gui-do cx-activate-item "Select Boundary Species*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "MenuBar*WriteSubMenu*Case...")
+(cx-gui-do cx-set-file-dialog-entries "Select File" '( "G:/internship/pylon/2D/fluent/test_c2_p.cas.h5") "CFF Case Files (*.cas.h5 )")
+Fast-loading "C:\PROGRA~1\ANSYSI~1\v212\fluent\fluent21.2.0\\addons\afd\lib\hdfio.bin"
+Done.
+
+Writing to Gourab:"G:/internship/pylon/2D/fluent/test_c2_p.cas.h5" in NODE0 mode and compression level 1 ...
+  Writing mesh ...
+       45424 cells,     1 zone  ...
+       91484 faces,    11 zones ...
+       46061 nodes,     1 zone  ...
+  Done.
+Done.
+/exit y
+
+Posting ANSYS Product Improvement Program performance data 
+Done.

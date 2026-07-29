@@ -1,0 +1,40 @@
+file
+
+read-case-data
+test_c2_p.cas.h5
+test_c2_p.dat.h5
+#k_omega_sst_c2_t2_reacting_species_transport_ti_uRANS.dat.h5
+
+
+
+#/solve/initialize/initialize-flow
+
+/file/autosave/data-frequency 25
+/file/autosave/max-file 100
+
+/file/auto-save/root-name "/scratch/18ae91r10/Gourab/test_c2_p_2D/result/"
+/solve/dual-time-iterate 10000 50
+
+quit
+
+/file
+
+write-case-data
+
+y
+
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+quit
+
+exit

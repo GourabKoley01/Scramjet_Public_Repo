@@ -1,0 +1,382 @@
+
+              Welcome to ANSYS Fluent 2021 R2
+
+              Copyright 1987-2021 ANSYS, Inc. All Rights Reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: May 28 2021 13:53:52 EDT  Build Id: 10201  
+ 
+Host spawning Node 0 on machine "Gourab" (win64).
+
+-----------------------------------------------------------------------------------
+ID    Hostname  Core  O.S.         PID    Vendor                                  
+-----------------------------------------------------------------------------------
+n4    Gourab    5/12  Windows-x64  13932  AMD Ryzen 5 4600H with Radeon Graphics  
+n3    Gourab    4/12  Windows-x64  9700   AMD Ryzen 5 4600H with Radeon Graphics  
+n2    Gourab    3/12  Windows-x64  11220  AMD Ryzen 5 4600H with Radeon Graphics  
+n1    Gourab    2/12  Windows-x64  14620  AMD Ryzen 5 4600H with Radeon Graphics  
+n0*   Gourab    1/12  Windows-x64  2436   AMD Ryzen 5 4600H with Radeon Graphics  
+host  Gourab          Windows-x64  4500   AMD Ryzen 5 4600H with Radeon Graphics  
+
+MPI Option Selected: intel
+Selected system interconnect: default
+-----------------------------------------------------------------------------------
+
+Cleanup script file is G:\\internship\\pylon\\ansys_mesh\\case_2\\case_file\\cleanup-fluent-Gourab-4500.bat
+
+Posting ANSYS Product Improvement Program startup data
+Done.
+
+Reading journal file G:\internship\pylon\ansys_mesh\case_2\case_file\_read_fluent_case_2.jou...
+
+> ;Journal file automatically created by Fluent!
+/file read-case G:/internship/pylon/ansys_mesh/case_2/case_file/pylon_test_case_2.cas.h5
+Fast-loading "C:\PROGRA~1\ANSYSI~1\v212\fluent\fluent21.2.0\\addons\afd\lib\hdfio.bin"
+Done.
+
+Reading from Gourab:"G:/internship/pylon/ansys_mesh/case_2/case_file/pylon_test_case_2.cas.h5" in NODE0 mode ...
+  Reading mesh ...
+Warning: reading 4 partition grid onto 5 compute node machine.
+         will auto partition.
+      586896 cells,     2 cell zones ...
+           8669 mixed cells,  zone id: 1421
+         578227 mixed cells,  zone id: 1426
+     2153162 faces,    23 face zones ...
+            717 polygonal wall faces,  zone id: 97
+            717 polygonal wall faces,  zone id: 2
+           4245 polygonal wall faces,  zone id: 82
+           4221 polygonal wall faces,  zone id: 95
+            708 polygonal pressure-outlet faces,  zone id: 83
+           2025 polygonal wall faces,  zone id: 84
+            671 polygonal wall faces,  zone id: 96
+            671 polygonal wall faces,  zone id: 3
+            668 polygonal wall faces,  zone id: 71
+            668 polygonal wall faces,  zone id: 4
+           2820 polygonal wall faces,  zone id: 86
+            227 polygonal wall faces,  zone id: 991
+              4 polygonal pressure-far-field faces,  zone id: 77
+              3 polygonal wall faces,  zone id: 1074
+              3 polygonal wall faces,  zone id: 5
+           7136 polygonal wall faces,  zone id: 81
+            553 polygonal wall faces,  zone id: 80
+            407 polygonal wall faces,  zone id: 79
+            261 polygonal wall faces,  zone id: 78
+            427 polygonal wall faces,  zone id: 76
+            422 polygonal pressure-far-field faces,  zone id: 75
+        2085717 mixed interior faces,  zone id: 1428
+          39871 mixed interior faces,  zone id: 1423
+     1024389 nodes,     1 node zone  ...
+  Done.
+
+
+Building...
+     mesh
+	auto partitioning mesh by Metis (fast, model-weighted),
+	distributing mesh
+		pairs.....,
+		parts.....,
+		faces.....,
+		nodes.....,
+		shadow nodes.....,
+		cells.....,
+        bandwidth reduction using Reverse Cuthill-McKee: 115750/4899 = 23.6273
+     materials,
+     interface,
+     domains,
+	mixture
+     zones,
+	fluid-pylon_body-pylon-shadow
+	fluid-pylon_body-pylon:96-shadow
+	fluid-pylon_body-pylon:71-shadow
+	pylon_walls-96-shadow
+	fluid-pylon_body-pylon
+	side_walls
+	side_walls-95
+	outlet
+	top_wall
+	fluid-pylon_body-pylon:96
+	fluid-pylon_body-pylon:71
+	bottom_wall
+	pylon_body-pylon:991
+	inlet_air
+	pylon_walls-96
+	bottom_expansion_wall
+	cavity_angular_wall
+	cavirt_horizontal_wall
+	cavity_vertical_wall
+	ignitor
+	inlet_fuel
+	interior--fluid
+	interior--pylon_body-pylon
+	fluid
+	pylon_body-pylon
+     parallel,
+Done.
+
+Preparing mesh for display...
+Done.
+
+> 
+adjoint/                mesh/                   report/
+define/                 parallel/               server/
+display/                plot/                   solve/
+exit                    preferences/            surface/
+file/                   print-license-usage     views/
+
+> 
+adjoint/                mesh/                   report/
+define/                 parallel/               server/
+display/                plot/                   solve/
+exit                    preferences/            surface/
+file/                   print-license-usage     views/
+
+> 
+> (cx-use-window-id 51)
+(cx-use-window-id 51)
+(cx-set-camera-relative '(-0.263376 -0.739283 -0.320665) '(0 0 0) '(-0.0838733 -0.254537 0.661253) 0 0)
+(cx-use-window-id 51)
+(cx-set-camera-relative '(0.484665 0.293909 -0.117334) '(0 0 0) '(0.148892 0.233494 -0.854741) 0 0)
+(cx-use-window-id 51)
+(cx-set-camera-relative '(-0.194209 0.0240825 0.193633) '(0 0 0) '(-0.00749932 0.01199 0.0720739) 0 0)
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 16))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 1)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 2)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 3)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 4)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 5)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 6)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 7)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 8)
+(cx-gui-do cx-activate-tab-index "Pressure Outlet*Frame2*Frame2" 0)
+(cx-gui-do cx-activate-item "Pressure Outlet*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-enable-apply-button "Pressure Outlet")
+(cx-gui-do cx-set-expression-entry "Pressure Outlet*Frame2*Frame2*Frame1(Momentum)*Table1*Table3(Turbulence)*ExpressionEntry9(Backflow Turbulent Intensity)" '("0.01" . 0))
+(cx-gui-do cx-activate-item "Pressure Outlet*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Pressure Outlet*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|General"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|General"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|General"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Methods"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Methods"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Methods"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list ))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list ))
+(cx-gui-do cx-set-toggle-button2 "Solution Methods*Table1*Table8*CheckButton1(High Order Term Relaxation)" #t)
+(cx-gui-do cx-activate-item "Solution Methods*Table1*Table8*CheckButton1(High Order Term Relaxation)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Controls"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Controls"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Controls"))
+(cx-gui-do cx-activate-item "Solution Controls*Table1*Table2*PushButton4(Equations)")
+(cx-gui-do cx-activate-item "Equations*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Solution Controls*Table1*Table2*PushButton6(Advanced)")
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 1)
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 2)
+(cx-gui-do cx-activate-tab-index "Advanced Solution Controls*Frame1" 0)
+(cx-gui-do cx-set-toggle-button2 "Advanced Solution Controls*Frame1*Frame1(Multigrid)*Table1*Table2*Table1(Algebraic Multigrid Controls)*Frame1*Frame1(Scalar Parameters)*ToggleBox3(Smoother Type)*ILU" #t)
+(cx-gui-do cx-activate-item "Advanced Solution Controls*Frame1*Frame1(Multigrid)*Table1*Table2*Table1(Algebraic Multigrid Controls)*Frame1*Frame1(Scalar Parameters)*ToggleBox3(Smoother Type)*ILU")
+(cx-gui-do cx-activate-item "Advanced Solution Controls*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Materials"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Materials"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Materials"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Species (Off)"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Species (Off)"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Species (Off)"))
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 1)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 2)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 1)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 2)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 3)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 4)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 5)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 6)
+(cx-gui-do cx-activate-tab-index "Species Model*Table2*Frame4(PDF Table Creation)" 0)
+(cx-gui-do cx-set-toggle-button2 "Species Model*Table1*ToggleBox1(Model)*Species Transport" #t)
+(cx-gui-do cx-activate-item "Species Model*Table1*ToggleBox1(Model)*Species Transport")
+(cx-gui-do cx-set-toggle-button2 "Species Model*Table1*Frame3(Reactions)*ToggleBox1*CheckButton1(Volumetric)" #t)
+(cx-gui-do cx-activate-item "Species Model*Table1*Frame3(Reactions)*ToggleBox1*CheckButton1(Volumetric)")
+(cx-gui-do cx-set-toggle-button2 "Species Model*Table2*Frame5(Turbulence-Chemistry Interaction)*ToggleBox1*Eddy-Dissipation" #t)
+(cx-gui-do cx-activate-item "Species Model*Table2*Frame5(Turbulence-Chemistry Interaction)*ToggleBox1*Eddy-Dissipation")
+(cx-gui-do cx-set-list-selections "Species Model*Table2*Table1(Mixture Properties)*DropDownList2(Mixture Material)" '( 18))
+(cx-gui-do cx-activate-item "Species Model*Table2*Table1(Mixture Properties)*DropDownList2(Mixture Material)")
+(cx-gui-do cx-activate-item "Species Model*PanelButtons*PushButton1(OK)")
+
+Material hydrogen-air:
+  Changing method of "Reaction" to "eddy-dissipation".
+
+Warning: Zero operating pressure being used but incompressible ideal gas
+is used as density method for some materials! This will result in zero
+density value for these materials. Please change the operating pressure
+or the density method.
+Warning: Pressure far-field boundary condition can only be used with ideal gas law.
+  Please change either the boundary condition type or enable ideal gas law.
+  Solver cannot proceed until this is fixed.
+	(cx-gui-do cx-activate-item "Information*OK")
+(cx-gui-do cx-set-list-selections "Materials*Table1*List1(Materials)" '( 1))
+(cx-gui-do cx-activate-item "Materials*Table1*List1(Materials)")
+(cx-gui-do cx-activate-item "Materials*Table1*ButtonBox2*PushButton1(Create/Edit)")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList4(Density)" '( 1))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList4(Density)")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList6(Thermal Conductivity)" '( 7))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList6(Thermal Conductivity)")
+
+Error: No user-defined functions of type udf-type-property have been loaded.
+Error Object: #f
+(cx-gui-do cx-activate-item "Error*OK")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList5(Cp (Specific Heat))" '( 3))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList5(Cp (Specific Heat))")
+(cx-gui-do cx-activate-item "Piecewise-Polynomial Profile*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList5(Cp (Specific Heat))" '( 0))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList5(Cp (Specific Heat))")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList6(Thermal Conductivity)" '( 5))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList6(Thermal Conductivity)")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList7(Viscosity)" '( 8))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList7(Viscosity)")
+(cx-gui-do cx-set-list-selections "Create/Edit Materials*Table2*Table1(Properties)*DropDownList9(Mass Diffusivity)" '( 3))
+(cx-gui-do cx-activate-item "Create/Edit Materials*Table2*Table1(Properties)*DropDownList9(Mass Diffusivity)")
+(cx-gui-do cx-activate-item "Create/Edit Materials*PanelButtons*PushButton3(Change/Create)")
+(cx-gui-do cx-activate-item "Create/Edit Materials*PanelButtons*PushButton1(Close)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Viscous (SST k-omega)"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Viscous (SST k-omega)"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Models|Viscous (SST k-omega)"))
+(cx-gui-do cx-activate-item "Viscous Model*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions|Inlet"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions|Inlet"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions|Inlet"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Cell Zone Conditions"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Cell Zone Conditions"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Cell Zone Conditions"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Cell Zone Conditions|Fluid|fluid (fluid, id=1426)"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Cell Zone Conditions|Fluid|fluid (fluid, id=1426)"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Setup|Cell Zone Conditions|Fluid|fluid (fluid, id=1426)"))
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 1)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 2)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 2)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 3)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 4)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 5)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 6)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 7)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 8)
+(cx-gui-do cx-activate-tab-index "Fluid*Frame2*Table3*Frame1" 0)
+(cx-gui-do cx-activate-item "Fluid*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 12))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 1)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 2)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 3)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 4)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 5)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 6)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 7)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 3)
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame4(Species)*Table1*Table6(Species Mass Fractions)*Table2*ExpressionEntry1(o2)" '("0" . 0))
+(cx-gui-do cx-enable-apply-button "Pressure Far-Field")
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame4(Species)*Table1*Table6(Species Mass Fractions)*Table2*ExpressionEntry1(o2)" '("0.323" . 0))
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame4(Species)*Table1*Table6(Species Mass Fractions)*Table3*ExpressionEntry1(h2o)" '("0.028" . 0))
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 13))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 1)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 2)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 3)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 4)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 5)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 6)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 7)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 0)
+(cx-gui-do cx-activate-tab-index "Pressure Far-Field*Frame3" 3)
+(cx-gui-do cx-enable-apply-button "Pressure Far-Field")
+(cx-gui-do cx-set-expression-entry "Pressure Far-Field*Frame3*Frame4(Species)*Table1*Table6(Species Mass Fractions)*Table1*ExpressionEntry1(h2)" '("1" . 0))
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Pressure Far-Field*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Methods"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Methods"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "Solution|Methods"))
+(cx-gui-do cx-activate-item "Solution Methods*Table1*Table8*PushButton2(Options)")
+(cx-gui-do cx-set-toggle-button2 "Relaxation Options*Table1(Variables)*ToggleBox1*All Variables" #t)
+(cx-gui-do cx-activate-item "Relaxation Options*Table1(Variables)*ToggleBox1*All Variables")
+(cx-gui-do cx-activate-item "Relaxation Options*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "MenuBar*WriteSubMenu*Case...")
+(cx-gui-do cx-set-file-dialog-entries "Select File" '( "pylon_test_case_2.cas.h5") "CFF Case Files (*.cas.h5 )")
+(cx-gui-do cx-activate-item "Question*OK")
+
+Writing to Gourab:"G:/internship/pylon/ansys_mesh/case_2/case_file/pylon_test_case_2.cas.h5" in NODE0 mode and compression level 1 ...
+  Writing mesh ...
+      586896 cells,     2 zones ...
+     2153162 faces,    23 zones ...
+     1024389 nodes,     1 zone  ...
+  Done.
+Done.
+/exit y
+
+Posting ANSYS Product Improvement Program performance data 
+Done.
